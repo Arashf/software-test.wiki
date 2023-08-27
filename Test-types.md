@@ -12,30 +12,20 @@ An integration test differs from a unit test in that it exercises two or more 
 
 
 ## Load tests
-A load test aims to determine whether or not a system can handle a specified load. For example, the number of concurrent users using an application and the app's ability to handle interactions responsively.
+A load test aims to determine whether a system can handle a specified load. For example, the number of concurrent users using an application and the app's ability to handle interactions responsively.
 
 
-Load and stress tests should be done in release and [production](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/environments?view=aspnetcore-7.0) mode and not in debug and development mode. [Release configurations](https://learn.microsoft.com/en-us/visualstudio/debugger/how-to-set-debug-and-release-configurations) are fully optimized with minimal logging. Debug configuration is not optimized. [Development](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/environments?view=aspnetcore-7.0) mode enables more information logging that can impact performance.
+Load and stress tests should be done in release and production mode and not in debug and development mode. Release configurations are fully optimized with minimal logging. Debug configuration is not optimized. Development mode enables more information logging that can impact performance.
 
 The following list contains third-party web performance tools with various feature sets:
 
 [Apache JMeter](https://jmeter.apache.org/)
-
 [ApacheBench (ab)](https://httpd.apache.org/docs/2.4/programs/ab.html)
-
 [Gatling](https://gatling.io/)
-
-
 [jmeter-dotnet-dsl.net](https://abstracta.github.io/jmeter-dotnet-dsl/)
-
 [k6](https://k6.io/)
-
 [Locust](https://locust.io/)
-
 [West Wind WebSurge](https://websurge.west-wind.com/)
-
 [Netling](https://github.com/hallatore/Netling)
-
 [Vegeta](https://github.com/tsenart/vegeta)
-
 [NBomber](https://github.com/PragmaticFlow/NBomber)
